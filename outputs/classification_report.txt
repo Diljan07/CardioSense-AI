@@ -1,0 +1,20 @@
+CardioSense AI Model Evaluation
+========================================
+
+Accuracy: 86.62%
+Macro F1-score: 0.4384
+
+                  precision    recall  f1-score   support
+
+          Normal       0.96      0.90      0.93     20068
+Supraventricular       0.08      0.01      0.02       519
+     Ventricular       0.25      0.69      0.37      1011
+
+        accuracy                           0.87     21598
+       macro avg       0.43      0.53      0.44     21598
+    weighted avg       0.91      0.87      0.88     21598
+
+Confusion Matrix:
+[[18002    67  1999]
+ [  400     6   113]
+ [  310     0   701]]
