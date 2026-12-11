@@ -215,9 +215,7 @@ CardioSense AI is an academic and experimental machine learning project. It is n
 
 **Diljan Ansari**
 
-B.Tech – Computer Science Engineering (Data Science & AI)
-Shri Ramswaroop Memorial University
-2024–2028
+AI & Machine Learning | Software Development | Generative AI
 
 **GitHub:** [https://github.com/Diljan07](https://github.com/Diljan07)
 
