@@ -1,6 +1,3 @@
-# CardioSense-AI
-AI-Based ECG Signal Analyzer using Machine Learning, MIT-BIH Arrhythmia Dataset, SMOTE, Random Forest and Streamlit for ECG signal classification and analysis.
-
 # ❤️ CardioSense AI – AI-Based ECG Signal Analyzer
 
 \<p align="center">   \<b>An Intelligent ECG Signal Analysis and Arrhythmia Classification System Using Machine Learning\</b> \</p>
